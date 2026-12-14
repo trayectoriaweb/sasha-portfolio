@@ -26,6 +26,9 @@ const projects = [
       { file: 'instagram_videos/DDfgYkTPG0Y.mp4', orientation: 'vertical', title: 'Social Content 01' },
       { file: 'instagram_videos/DDxjW7YP2OA.mp4', orientation: 'vertical', title: 'Social Content 02' },
       { file: 'instagram_videos/DD72ewYP0lr.mp4', orientation: 'vertical', title: 'Social Content 03' },
+      { file: 'media/habitus-furniture/the-art-of-craftsmanship.mp4', orientation: 'vertical', title: 'The Art of Craftsmanship', credit: 'HABITUS Furniture · producción Ohana' },
+      { file: 'media/habitus-furniture/oasis-at-home.mp4', orientation: 'vertical', title: 'Oasis At Home', credit: 'HABITUS Furniture · producción Ohana' },
+      { file: 'media/habitus-furniture/design-meets-functionality.mp4', orientation: 'vertical', title: 'Design Meets Functionality', credit: 'HABITUS Furniture · producción Ohana' },
     ]
   },
   {
@@ -159,6 +162,20 @@ function renderProjects() {
         item.addEventListener('click', () => {
           openVideoModal(video.currentSrc || relativeUrl, file, proj.title, orientation, videoData.title);
         });
+      }
+
+      if (videoData.credit) {
+        const caption = document.createElement('div');
+        caption.className = 'video-item__caption';
+        const title = document.createElement('span');
+        title.className = 'video-item__caption-title';
+        title.textContent = videoData.title;
+        const credit = document.createElement('span');
+        credit.className = 'video-item__caption-credit';
+        credit.textContent = videoData.credit;
+        caption.append(title, credit);
+        item.appendChild(caption);
+        item.setAttribute('aria-label', `${videoData.title} — ${videoData.credit}`);
       }
 
       grid.appendChild(item);
