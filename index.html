@@ -5,67 +5,101 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sasha Goy — Video Editor & Designer</title>
   <meta name="description" content="Portfolio de Sasha Goy — Editor de video, diseñador gráfico y director de arte / creatividad publicitaria." />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=habitus-social-content-20261214" />
 </head>
 <body>
 
   <!-- NAV -->
   <nav class="nav">
     <span class="nav__name">Sasha Goy</span>
-    <ul class="nav__links">
+    <button class="nav__toggle" id="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav__links" id="nav-links">
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="mailto:sasha.dgoy@gmail.com">Contact</a></li>
+      <li><a href="#contact">Contacto</a></li>
     </ul>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
+    <video class="hero__backdrop hero__backdrop--video" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="gifs/hero-background-poster.jpg">
+      <source src="gifs/hero-background-wide.mp4" type="video/mp4" />
+      <img src="gifs/hero-background-wide.gif" alt="" />
+    </video>
     <div class="hero__top">
-      <h1 class="hero__title">Video<br>Editor.</h1>
+      <h1 class="hero__title">Video<br>Editor</h1>
       <p class="hero__sub">Rosario · Motion · Art Direction · Graphic Design</p>
     </div>
 
-    <!-- GIF REEL SHOWCASE (COLOR & MOTION UNDER TITLE) -->
-    <div class="hero__showcase">
-      <div class="showcase-strip">
-        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Cofitness" data-filter-target="cofitness">
-          <img src="gifs/hero_cofitness.gif" alt="Cofitness Motion Reel" class="showcase-card__img" />
-          <span class="showcase-card__tag">Cofitness</span>
-        </a>
-        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver AI Wedding Film" data-filter-target="casamiento">
-          <img src="gifs/hero_casamiento.gif" alt="AI Wedding Film" class="showcase-card__img" />
-          <span class="showcase-card__tag">AI Film</span>
-        </a>
-        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Social & Content" data-filter-target="social">
-          <img src="gifs/hero_dulce.gif" alt="Dulce de Leche Music Reel" class="showcase-card__img" />
-          <span class="showcase-card__tag">Social / Reel</span>
-        </a>
-        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver Videocasos Publicitarios" data-filter-target="videocasos">
-          <img src="gifs/hero_tada.gif" alt="TaDa Modo Redirexionar" class="showcase-card__img" />
-          <span class="showcase-card__tag">TaDa</span>
-        </a>
-        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Cofitness Motion" data-filter-target="cofitness">
-          <img src="gifs/hero_cofitness_2.gif" alt="Cofitness Brand Reel" class="showcase-card__img" />
-          <span class="showcase-card__tag">Motion</span>
-        </a>
-        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver Ficción & Narrativa" data-filter-target="videocasos">
-          <img src="gifs/hero_choque.gif" alt="Incidentes Graciosos - Ficción" class="showcase-card__img" />
-          <span class="showcase-card__tag">Narrativa</span>
-        </a>
-      </div>
-    </div>
   </header>
+
+  <!-- GIF REEL SHOWCASE (BELOW THE FULL HERO) -->
+  <section class="hero__showcase" aria-label="Selección de proyectos">
+      <div class="showcase-strip">
+        <div class="showcase-track">
+        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Cofitness — Reel 01" data-filter-target="social" data-work-target="social-cofitness-01">
+          <img src="gifs/hero_cofitness.gif" alt="Cofitness Motion Reel" class="showcase-card__img" />
+          <span class="showcase-card__tag">COFITNESS</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver AI Wedding Film" data-filter-target="casamiento" data-work-target="ai-wedding-film">
+          <img src="gifs/hero_casamiento.gif" alt="AI Wedding Film" class="showcase-card__img" />
+          <span class="showcase-card__tag">AI WEDDING FILM</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Dulce de Leche — Reel" data-filter-target="casamiento" data-work-target="ai-dulce-reel">
+          <img src="gifs/hero_dulce.gif" alt="Dulce de Leche Music Reel" class="showcase-card__img" />
+          <span class="showcase-card__tag">AI REEL</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver TaDa — Videocaso" data-filter-target="videocasos" data-work-target="videocasos-tada">
+          <img src="gifs/hero_tada.gif" alt="TaDa Modo Redirexionar" class="showcase-card__img" />
+          <span class="showcase-card__tag">TADA · VIDEOCASO</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Cofitness — Motion" data-filter-target="social" data-work-target="social-cofitness-02">
+          <img src="gifs/hero_cofitness_2.gif" alt="Cofitness Brand Reel" class="showcase-card__img" />
+          <span class="showcase-card__tag">COFITNESS</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver concepto propio para Galeno — Choque" data-filter-target="videocasos" data-work-target="videocasos-galeno-choque">
+          <img src="gifs/hero_choque.gif" alt="Concepto propio de videocaso para Galeno — Choque" class="showcase-card__img" />
+          <span class="showcase-card__tag">GALENO · CHOQUE (CONCEPTO)</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver Coloplast" data-filter-target="videocasos" data-work-target="videocasos-coloplast">
+          <img src="gifs/hero_kocami.gif" alt="Coloplast — videocaso publicitario" class="showcase-card__img" loading="lazy" />
+          <span class="showcase-card__tag">COLOPLAST</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--vertical" title="Ver Social Content — Reel 01" data-filter-target="social" data-work-target="social-content-01">
+          <img src="gifs/hero_social_content.gif" alt="Social Content — reel vertical" class="showcase-card__img" loading="lazy" />
+          <span class="showcase-card__tag">REEL · 01</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver concepto propio para Galeno — Incendio" data-filter-target="videocasos" data-work-target="videocasos-galeno-incendio">
+          <img src="gifs/hero_incendio.gif" alt="Concepto propio de videocaso para Galeno — Incendio" class="showcase-card__img" loading="lazy" />
+          <span class="showcase-card__tag">GALENO · INCENDIO (CONCEPTO)</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver Patagonia — Dulce de Leche" data-filter-target="patagonia" data-work-target="patagonia-lyric-dulce">
+          <img src="gifs/hero_patagonia_lyric.webp" alt="Fragmento del lyric video Dulce de Leche de Patagonia" class="showcase-card__img" loading="lazy" />
+          <span class="showcase-card__tag">DULCE DE LECHE · LYRIC</span>
+        </a>
+        <a href="#work" class="showcase-card showcase-card--horizontal" title="Ver Patagonia — Gira Nacional" data-filter-target="patagonia" data-work-target="patagonia-lyric-gira">
+          <img src="gifs/hero_patagonia_gira.webp" alt="Fragmento del videoclip Gira Nacional de Patagonia" class="showcase-card__img" loading="lazy" />
+          <span class="showcase-card__tag">GIRA NACIONAL</span>
+        </a>
+        </div>
+      </div>
+  </section>
 
   <!-- WORK -->
   <section class="work" id="work">
     <div class="work__filters" id="work-filters">
       <button class="filter-btn active" data-filter="all">All Projects</button>
-      <button class="filter-btn" data-filter="cofitness">Cofitness</button>
       <button class="filter-btn" data-filter="social">Social & Content</button>
-      <button class="filter-btn" data-filter="patagonia">Patagonia Música</button>
-      <button class="filter-btn" data-filter="videocasos">Videocasos Publicitarios</button>
-      <button class="filter-btn" data-filter="casamiento">IA Wedding Film</button>
+      <button class="filter-btn" data-filter="casamiento">AI Projects</button>
+      <button class="filter-btn" data-filter="patagonia">Lyric Videos</button>
+      <button class="filter-btn" data-filter="videocasos">Publicidad</button>
     </div>
 
     <div class="projects-container" id="projects-container">
@@ -78,39 +112,57 @@
     <div class="about__inner">
       <h2 class="about__title">About</h2>
       <div class="about__grid">
-        <div class="about__photo-wrapper">
-          <img src="sasha-goy.png" alt="Sasha Goy — Video Editor" class="about__photo" loading="lazy" />
+        <div class="about__profile">
+          <div class="about__photo-wrapper">
+            <img src="sasha-goy.png" alt="Sasha Goy — Video Editor" class="about__photo" loading="lazy" />
+          </div>
+          <div class="about__social-links" aria-label="Redes profesionales">
+            <a href="https://www.linkedin.com/in/sasha-goy" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.behance.net/angelesgoy" target="_blank" rel="noopener noreferrer">Behance <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div class="about__content">
           <p class="about__bio">
-            Editor de video con base en Rosario, Argentina. Pasé por agencias trabajando para clientes
-            locales, de Buenos Aires y de Miami — y también en formato freelance. Uso Premiere Pro y
-            After Effects como herramientas de trabajo diario.
+            Editor de video residente en Rosario, Argentina. Trabajé en agencias y también como freelance.
             <br><br>
             Soy diseñador gráfico, lo que me permite unir criterio visual con narrativa audiovisual.
-            Estudié creatividad publicitaria como director de arte, entonces puedo entender integralmente cómo funciona
-            el universo de la comunicación, la estética y el ritmo de cada pieza. La edición de video no es solo oficio:
+            Estudié creatividad publicitaria como director de arte, una formación que me permite comprender de forma
+            integral la comunicación, la estética y el ritmo de cada pieza. La edición de video no es solo mi oficio:
             es lo que más me apasiona.
           </p>
-          <ul class="about__tags">
-            <li>Video Editing — Premiere Pro &amp; After Effects</li>
-            <li>Graphic Design &amp; Visual Identity</li>
-            <li>Advertising Creativity &amp; Art Direction</li>
-            <li>Agency &amp; Freelance Experience</li>
-            <li>Argentina · Buenos Aires · Miami</li>
-          </ul>
+          <div class="about__toolset">
+            <h3 class="about__toolset-title">Herramientas</h3>
+            <ul class="about__tags" aria-label="Herramientas de trabajo">
+              <li>Premiere Pro</li>
+              <li>Illustrator</li>
+              <li>Photoshop</li>
+              <li>After Effects</li>
+            </ul>
+          </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact__inner">
+        <h2 class="contact__title" id="contact-title">Contacto</h2>
+      <p class="contact__copy">¿Hablamos de tu próximo proyecto?</p>
+      <div class="contact__links">
+        <a class="contact__link" href="https://wa.me/3412114664" target="_blank" rel="noopener">
+          WhatsApp <span>341 211 4664 ↗</span>
+        </a>
+        <a class="contact__link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sasha.dgoy%40gmail.com" target="_blank" rel="noopener">
+          Email <span>sasha.dgoy@gmail.com ↗</span>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <span>© 2024 Sasha Goy</span>
-    <div class="footer__links">
-      <a href="https://www.linkedin.com/in/sasha-goy" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.behance.net/angelesgoy" target="_blank" rel="noopener">Behance</a>
-    </div>
+    <span>© 2026 Sasha Goy</span>
   </footer>
 
   <!-- VIDEO LIGHTBOX MODAL -->
@@ -119,9 +171,11 @@
       <button class="video-modal__close" id="modal-close-btn" aria-label="Cerrar video">&times;</button>
       <div class="video-modal__player-container" id="modal-native-container">
         <video id="modal-video-player" playsinline controls preload="auto"></video>
+        <div class="video-modal__controls" id="modal-native-controls"></div>
       </div>
       <div class="video-modal__player-container" id="modal-youtube-container" style="display: none;">
-        <iframe id="modal-youtube-player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <div class="video-modal__youtube-mount" id="modal-youtube-mount"></div>
+        <div class="video-modal__controls" id="modal-youtube-controls"></div>
       </div>
       <div class="video-modal__info">
         <span id="modal-video-title" class="video-modal__title"></span>
@@ -130,6 +184,36 @@
     </div>
   </dialog>
 
-  <script src="main.js"></script>
+  <!-- FLOATING CONTACT -->
+  <button class="contact-fab" id="contact-fab" type="button" aria-controls="contact-panel" aria-expanded="false">
+    <span class="contact-fab__icon" aria-hidden="true">↗</span>
+    <span>Contacto</span>
+  </button>
+  <aside class="contact-panel" id="contact-panel" aria-labelledby="contact-panel-title" hidden>
+    <div class="contact-panel__header">
+      <div>
+        <h2 id="contact-panel-title">Hablemos de tu proyecto</h2>
+      </div>
+      <button class="contact-panel__close" id="contact-panel-close" type="button" aria-label="Cerrar contacto">&times;</button>
+    </div>
+    <div class="contact-panel__body">
+      <form class="contact-form" id="contact-form">
+        <label for="contact-email">Tu email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required />
+        <label for="contact-subject">Asunto</label>
+        <input id="contact-subject" name="subject" type="text" placeholder="¿En qué trabajamos?" required />
+        <label for="contact-message">Mensaje</label>
+        <textarea id="contact-message" name="message" rows="4" placeholder="Contame un poco sobre tu idea..." required></textarea>
+        <button class="contact-form__submit" type="submit">Preparar email <span aria-hidden="true">↗</span></button>
+        <p class="contact-form__note">Se abrirá un borrador con los datos cargados para que puedas enviarlo.</p>
+      </form>
+      <a class="contact-panel__mailto" href="mailto:sasha.dgoy@gmail.com">Abrir con otra aplicación de correo</a>
+    </div>
+    <a class="contact-panel__whatsapp" href="https://wa.me/3412114664" target="_blank" rel="noopener noreferrer">
+      Comunicarse por WhatsApp <span aria-hidden="true">↗</span>
+    </a>
+  </aside>
+
+  <script src="main.js?v=habitus-social-content-20261214"></script>
 </body>
 </html>
